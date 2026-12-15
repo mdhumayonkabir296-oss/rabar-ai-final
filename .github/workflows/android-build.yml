@@ -9,17 +9,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm install -g @ionic/cli && npm install
+      - run: npm install -g @ionic/cli
+      - run: ionic start rabar-ai blank --type=angular --no-interactive --no-git
+      - run: cd rabar-ai && npm install @capacitor/core @capacitor/cli @capacitor/android
+      - run: cd rabar-ai && npx cap add android
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
           java-version: '17'
       - uses: android-actions/setup-android@v3
-      - run: |
-          ionic cap sync android
-          cd android
-          ./gradlew assembleDebug
+      - run: cd rabar-ai && npx cap sync android
+      - run: cd rabar-ai/android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: Rabar-AI-APK
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: rabar-ai/android/app/build/outputs/apk/debug/app-debug.apk
