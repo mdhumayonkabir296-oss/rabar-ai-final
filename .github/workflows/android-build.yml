@@ -7,7 +7,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: '17'
@@ -16,17 +16,19 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
-      - run: npm install -g @ionic/cli
+      - run: npm create @capacitor/app@latest rabar-ai -- --package-id=com.rabar.ai --web-dir=www --no-git --no-install
 
-      - run: ionic start rabar-ai blank --type=angular --no-interactive --capacitor --no-git
+      - run: cd rabar-ai && npm install
 
       - run: cd rabar-ai && npm install @capacitor/android
 
       - run: cd rabar-ai && npx cap add android
 
-      - run: cd rabar-ai && npx cap sync android
+      - run: cd rabar-ai && mkdir -p www && echo "<html><body style='font-family:sans-serif;text-align:center;margin-top:40%'><h1>Rabar AI</h1><p>by Humayon</p></body></html>" > www/index.html
+
+      - run: cd rabar-ai && npx cap copy android
 
       - run: cd rabar-ai/android && chmod +x gradlew && ./gradlew assembleDebug
 
