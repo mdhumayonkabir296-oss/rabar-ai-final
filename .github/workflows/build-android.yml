@@ -18,8 +18,7 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+      - 
       - run: npm install
       - run: npm run build
       - name: Add Android platform
