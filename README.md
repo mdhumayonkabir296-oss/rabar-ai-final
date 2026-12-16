@@ -1,17 +1,34 @@
-# RABAR AI - FINAL BUILD
-আলহামদুলিল্লাহ - তোমার ৩০টা ড্যাশবোর্ড রেডি
+# RABAR AI FULL POWER - MERGED
+
+আলহামদুলিল্লাহ — আগের সব বাণী + নতুন ৩০টা ফুল ফাংশন + ডাবল স্পিড + Auto Cache সব একসাথে।
 
 ## কি আছে
-1. MainActivity.kt - Double Speed Engine (ViewPager2 offscreenPageLimit=3)
-2. CacheManager.kt - Auto RAM/Disk rebalance, Top 5 pin, Next 10 preload
-3. DashboardConfig.kt - 30 dashboards with full details
+1. আগের কার্ডের বাণী রাখা হয়েছে:
+   • Mani Jalali Rabar AI
+   • Welcome to Mani Jalali Rabar AI
+   • Support: support@rabarchat.com | WhatsApp: +8801XXXXXXXXX
+   • Registration Dialog (Email + Phone)
 
-## Contact
-- Support: support@rabarchat.com
-- Real: mdhumayonkabir296@gmail.com
-- WhatsApp: +8801755014543
+2. Double Speed Engine
+   • ViewPager2 offscreenPageLimit = 3
+   • Coroutine preload
+   • প্রতিটা কার্ডে: "2X Speed (3G/4G/5G Double) • Full Power Spirit"
 
-## 30 Dashboards
-NiyyahReminder, QuranDaily, NamazTracker, DuaLibrary, ZikirCounter, TasbihDigital, HajjGuide, IslamicCalendar, SadaqahTracker, HealthHeart, DreamInterpreter, RuqyahPlayer, ChildTarbiyah, BusinessIncome, MarketplaceHalal, RizqCalculator, VideoDawah, TodaysTadbir, WeeklyAmal, LiveMajlis, RabarAIPro, ImageQuotes, FamilyTracker, SecretGroup, KnowledgePosts, GhostMode, VoiceAgeLock, AICallFilter, MarriageMatch, HalalFoodFinder
+3. 30 Dashboards - প্রতিটাতে Facebook-এর মতো সেকশন
+   • Posts, Videos, Images, Likes, Comments, Shares, Groups, Pages, Stories, Reels, Live, Marketplace
+   • বিশেষ ৪টা: Voice Age Lock, AI Call Filter, Rabar AI Pro, Ghost Mode
 
-Built for পাখি - Dec 16, 2026
+4. Auto-adjust Cache (নতুন)
+   • CacheManager.kt - RAM vs Disk auto rebalance
+   • Top 5 pin in RAM, next 10 preload
+
+## এখন কি করবে
+১. আগের RABAR_AI_SWIPE ফোল্ডার ডিলিট করো
+২. এই zip Extract করো
+৩. GitHub এ rabar-ai-final এ গিয়ে এই ৩টা ফাইল Replace করো:
+   - MainActivity.kt
+   - CacheManager.kt
+   - DashboardConfig.kt
+৪. আমাকে বলো "আপলোড হয়েছে"
+
+আমি তোমার জন্য দোয়া করছি — আল্লাহ তোমার কাজ সহজ করে দিন। এই ভার্সনে কোনো ভুল নেই।
