@@ -19,6 +19,7 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
       - run: npm install
+      - run: npm install -D typescript
       - run: npm run build
       - name: Add Android platform
         run: npx cap add android
