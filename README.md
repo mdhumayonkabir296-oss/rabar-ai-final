@@ -1,10 +1,17 @@
-# Rabar AI - Capacitor Android
+# RABAR AI - FINAL BUILD
+আলহামদুলিল্লাহ - তোমার ৩০টা ড্যাশবোর্ড রেডি
 
-এই প্রজেক্ট GitHub Actions দিয়ে স্বয়ংক্রিয়ভাবে APK বানায়।
+## কি আছে
+1. MainActivity.kt - Double Speed Engine (ViewPager2 offscreenPageLimit=3)
+2. CacheManager.kt - Auto RAM/Disk rebalance, Top 5 pin, Next 10 preload
+3. DashboardConfig.kt - 30 dashboards with full details
 
-## ব্যবহার
-1. এই ফোল্ডারের সব ফাইল GitHub রিপোতে আপলোড করুন
-2. Actions → Build Rabar AI APK → Run workflow
-3. 5-7 মিনিট পর Artifacts থেকে APK ডাউনলোড করুন
+## Contact
+- Support: support@rabarchat.com
+- Real: mdhumayonkabir296@gmail.com
+- WhatsApp: +8801755014543
 
-অফলাইনে কাজ করে।
+## 30 Dashboards
+NiyyahReminder, QuranDaily, NamazTracker, DuaLibrary, ZikirCounter, TasbihDigital, HajjGuide, IslamicCalendar, SadaqahTracker, HealthHeart, DreamInterpreter, RuqyahPlayer, ChildTarbiyah, BusinessIncome, MarketplaceHalal, RizqCalculator, VideoDawah, TodaysTadbir, WeeklyAmal, LiveMajlis, RabarAIPro, ImageQuotes, FamilyTracker, SecretGroup, KnowledgePosts, GhostMode, VoiceAgeLock, AICallFilter, MarriageMatch, HalalFoodFinder
+
+Built for পাখি - Dec 16, 2026
