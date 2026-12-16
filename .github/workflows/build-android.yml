@@ -1,0 +1,66 @@
+name: Build Rabar AI APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 18
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Install TypeScript tools
+        run: npm install -D typescript ts-node
+
+      - name: Build web assets
+        run: npm run build
+
+      - name: Prepare Capacitor config (fix CommonJS bug)
+        run: |
+          # Delete TypeScript config to avoid Capacitor loader bug
+          rm -f capacitor.config.ts
+          # Create clean JavaScript config
+          cat > capacitor.config.js << 'EOF'
+          module.exports = {
+            appId: 'com.rabar.ai',
+            appName: 'Rabar AI',
+            webDir: 'www',
+            bundledWebRuntime: false
+          };
+          EOF
+
+      - name: Add Android platform
+        run: npx cap add android
+
+      - name: Copy web assets to Android
+        run: npx cap copy android
+
+      - name: Build Debug APK
+        working-directory: android
+        run: |
+          chmod +x ./gradlew
+          ./gradlew assembleDebug
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Rabar-AI-APK
+          path: android/app/build/outputs/apk/debug/app-debug.apk
